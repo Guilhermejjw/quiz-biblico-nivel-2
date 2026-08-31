@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Bíblico - Nível 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <!-- Barra de Progresso Superior -->
+    <div class="progress-bar-container">
+      <div id="progress-bar" class="progress-bar"></div>
+    </div>
+
+    <!-- Cabeçalho do Quiz -->
+    <div class="quiz-header">
+      <span id="question-number">Pergunta 1/5</span>
+      <div id="timer" class="timer-badge">⏱️ <span id="time-left">15</span>s</div>
+    </div>
+
+    <!-- Área da Pergunta -->
+    <div class="question-box">
+      <span id="difficulty-badge" class="badge">Fácil</span>
+      <h2 id="question-text">Texto da Pergunta</h2>
+    </div>
+
+    <!-- Alternativas -->
+    <div id="options-container" class="options-grid"></div>
+
+    <!-- Rodapé e Dica -->
+    <div class="quiz-footer">
+      <button id="help-btn" class="btn-help">💡 Usar Dica (Eliminar 2)</button>
+      <button id="next-btn" class="btn-next" disabled>Próxima Pergunta ➔</button>
+    </div>
+
+    <!-- Tela de Resultado Final (Inicia oculta) -->
+    <div id="result-screen" class="result-screen hidden">
+      <h2>🎉 Quiz Concluído!</h2>
+      <div class="score-box">
+        <p>Você acertou <strong id="final-score">0</strong> de <strong id="total-questions">0</strong> perguntas.</p>
+        <p id="performance-message" class="performance-message"></p>
+      </div>
+      <button id="restart-btn" class="btn-restart">Reiniciar Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
